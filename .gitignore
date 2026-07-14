@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Dataset and model artifacts
+Mask-Detection-Dataset/
+datasets/
+runs/
+weights/
+uploads/
+*.pt
+*.onnx
+*.engine
+*.torchscript
+
+# Generated result images
+docs/*.png
+docs/*.jpg
+docs/*.jpeg
+docs/*.csv
+docs/*.json
+!docs/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
